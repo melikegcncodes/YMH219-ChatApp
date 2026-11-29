@@ -14,7 +14,7 @@ YMH219 Nesne Tabanlı Programlama dersi için geliştirilen C# Windows Forms soh
 
 1. Depoyu indirin veya klonlayın.
 2. Windows üzerinde Visual Studio’nun **.NET masaüstü geliştirme** iş yükünün ve .NET Framework 4.7.2 hedefleme araçlarının kurulu olduğundan emin olun.
-3. `ChatApp.slnx` çözümünü veya `ChatApp/ChatApp.csproj` proje dosyasını açın.
+3. `ChatApp.slnx` çözümünü açın. `.slnx` biçimi Visual Studio 2022 sürüm 17.13 ve sonrasında açılır. Daha eski bir sürüm kullanıyorsanız `ChatApp/ChatApp.csproj` proje dosyasını açın.
 4. **Build → Build Solution** ile derleyin.
 5. Derlemeden sonra `ChatApp/bin/Debug/ChatApp.exe` dosyasını iki kez açın.
 
@@ -23,7 +23,7 @@ YMH219 Nesne Tabanlı Programlama dersi için geliştirilen C# Windows Forms soh
 1. İlk pencerede **Sunucu** rolünü seçin. Kullanıcı adı yazın, portu `5050` bırakın ve **Sunucuyu Başlat** düğmesine basın.
 2. İkinci pencerede **İstemci** rolünü seçin. Farklı bir kullanıcı adı yazın. Sunucu adresi `127.0.0.1`, port `5050` olsun. **Bağlan** düğmesine basın.
 3. Bağlantı kurulunca mesaj kutusuna yazıp **Gönder** düğmesine veya Enter tuşuna basın.
-4. Her iki pencere de mesajları `[HH:mm:ss] Kullanıcı: Mesaj` biçiminde gösterir. Bağlı kişinin adı ve bağlantı adresi sağdaki listede görünür.
+4. Her iki pencere de mesajları `[HH:mm:ss] Kullanıcı: Mesaj` biçiminde gösterir. Bağlı kişinin adı ve bağlantı adresi sağdaki listede görünür. Bu liste sunucuda **Bağlı istemciler**, istemcide **Bağlı sunucu** başlığını taşır.
 5. **Bağlantıyı Kes** düğmesi o pencerenin bağlantısını durdurur. İstemci ayrıldığında sunucu yeni bir istemci beklemeyi sürdürür. Sunucu durdurulursa istemcinin bağlantısı da kapanır.
 
 ## Özellikler
@@ -54,20 +54,22 @@ YMH219 Nesne Tabanlı Programlama dersi için geliştirilen C# Windows Forms soh
 
 ## Ekran görüntüleri
 
-Karşılıklı mesajlaşma ve bağlantı bilgileri:
+Sunucu penceresi: Talha adlı istemciyle karşılıklı mesajlaşma, yeniden bağlanma ve sağdaki listede bağlı istemcinin adı ile adresi:
 
-![Sunucu ve istemcide karşılıklı mesajlaşma](docs/sohbet.png)
+![Sunucu penceresinde mesajlaşma ve bağlı istemci](docs/sohbet.png)
 
-Bağlantı hatasının uygulama kapanmadan gösterilmesi:
+İstemci penceresi: Sunucu kapatıldıktan sonra yapılan bağlantı denemesinin hatası Mesajlar alanında gösterilir, uygulama açık kalır:
 
-![Bağlantı hatası](docs/baglanti-hatasi.png)
+![İstemcide bağlantı hatası](docs/baglanti-hatasi.png)
 
-## Sınırlar
+## Bilinen sınırlamalar
 
 - Bu sürüm aynı Windows bilgisayarda çalışan iki uygulama örneği için hazırlanmıştır. Sunucu yalnızca `127.0.0.1` adresini dinler.
 - Sunucu aynı anda bir istemci kabul eder. İkinci istemciye sunucunun dolu olduğu bildirilir.
 - Kullanıcı adı en fazla 32, mesaj en fazla 2000 karakterdir. Mesajlar tek satırdır.
+- Sunucu adresi alanına IP adresi yazılır. `localhost` gibi bir ad yerine `127.0.0.1` kullanılmalıdır.
 - Mesaj geçmişi bellekte tutulur. Uygulama kapanınca geçmiş saklanmaz.
+- Ağ hatalarının ayrıntısı Windows’un sistem dilinde gelir. İngilizce Windows’ta bu açıklama İngilizce görünür. Uzun hata satırı yatay kaydırma çubuğuyla okunabilir.
 
 ## Öğrenci
 
