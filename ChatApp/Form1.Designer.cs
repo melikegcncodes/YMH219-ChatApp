@@ -102,7 +102,7 @@
             // 
             this.btnBaglan.Location = new System.Drawing.Point(660, 45);
             this.btnBaglan.Name = "btnBaglan";
-            this.btnBaglan.Size = new System.Drawing.Size(170, 40);
+            this.btnBaglan.Size = new System.Drawing.Size(200, 40);
             this.btnBaglan.TabIndex = 4;
             this.btnBaglan.Text = "Bağlan / Başlat";
             this.btnBaglan.UseVisualStyleBackColor = true;
@@ -110,9 +110,9 @@
             // btnBaglantiKes
             // 
             this.btnBaglantiKes.Enabled = false;
-            this.btnBaglantiKes.Location = new System.Drawing.Point(850, 45);
+            this.btnBaglantiKes.Location = new System.Drawing.Point(870, 45);
             this.btnBaglantiKes.Name = "btnBaglantiKes";
-            this.btnBaglantiKes.Size = new System.Drawing.Size(200, 40);
+            this.btnBaglantiKes.Size = new System.Drawing.Size(180, 40);
             this.btnBaglantiKes.TabIndex = 5;
             this.btnBaglantiKes.Text = "Bağlantıyı Kes";
             this.btnBaglantiKes.UseVisualStyleBackColor = true;
