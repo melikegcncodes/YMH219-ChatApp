@@ -2,6 +2,20 @@
 
 YMH219 Nesne Tabanlı Programlama dersi için geliştirilen C# Windows Forms sohbet uygulamasıdır. Aynı uygulama iki kez açılır. Bir örnek sunucu, diğer örnek istemci olarak çalışır. Kullanıcılar TCP üzerinden karşılıklı mesaj gönderir.
 
+## Derlenmiş Release sürümü
+
+**v1.0.0 · Windows · AnyCPU**: [Derlenmiş Release ZIP’ini indir](https://github.com/melikegcncodes/YMH219-ChatApp/releases/download/v1.0.0/YMH219-ChatApp-Release-Windows-AnyCPU.zip).
+
+1. ZIP dosyasının tamamını bir klasöre çıkarın.
+2. İçindeki `ChatApp.exe` dosyasını çalıştırın.
+3. EXE ile birlikte gelen `.config`, DLL ve varsa `Models` klasörünü aynı dosya düzeninde tutun.
+
+Gereksinimler: Windows ve **.NET Framework 4.7.2** veya uyumlu daha yeni sürümü. Hazır paketi çalıştırmak için Visual Studio kurulumu gerekmez.
+
+[Sürüm ayrıntıları ve SHA-256 doğrulama dosyası](https://github.com/melikegcncodes/YMH219-ChatApp/releases/tag/v1.0.0).
+
+Sohbeti aynı bilgisayarda denemek için `ChatApp.exe` dosyasını iki kez açın; bir pencerede sunucu, diğerinde istemci rolünü seçin.
+
 ## Kullanılan teknolojiler
 
 - C# ve Windows Forms
